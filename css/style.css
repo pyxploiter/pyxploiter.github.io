@@ -1386,3 +1386,29 @@ a:hover {
 .section-bg {
     background-color: #f4faff !important;
 }
+.publication .publications-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55rem;
+    max-width: 100%;
+    min-height: 44px;
+    margin-top: .75rem;
+    padding: .6rem 1.1rem;
+    border: 2px solid transparent;
+    border-radius: 2rem;
+    background: var(--hero-head);
+    color: #182a34;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.publication .publications-button:hover {
+    background: #a1eff8;
+    border-color: #236675;
+}
+
+.publication .publications-button:focus-visible {
+    outline: 3px solid var(--text-main);
+    outline-offset: 3px;
+}
